@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi 👋, I'm Arbin Taj
 
-<!--
-**ArbinTaj123/ArbinTaj123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack Developer | Angular & .NET | Learning Laravel  
+🚀 Passionate about building scalable web applications  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧑‍💻 About Me
+- 💼 Experience in Angular & .NET development  
+- 🧠 Strong in SQL Server and backend logic  
+- 🌱 Currently learning Laravel  
+- 👩‍🏫 Coding Instructor experience  
+
+---
+
+## 🚀 Projects
+- Doctor Appointment System (Angular + .NET)
+- Laravel Job Portal (In Progress)
+
+---
+
+## 🛠️ Tech Stack
+- C#, .NET, Angular  
+- HTML, CSS, JavaScript  
+- MS SQL Server  
+
+---
+
+## 📫 Contact
+📧 arbintaj638@gmail.com
